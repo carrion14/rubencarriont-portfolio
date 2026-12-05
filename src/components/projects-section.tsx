@@ -132,7 +132,7 @@ function ProjectMedia({
   }
 
   if (isVideoAsset(src)) {
-    return <video src={src} className={className} controls={controls} muted loop playsInline preload="metadata" />
+    return <video src={`${src}#t=0.5`} className={className} controls={controls} muted loop playsInline preload="metadata" />
   }
 
   if (fill) return <Image src={src} alt={alt} fill sizes={sizes} className={className} />
