@@ -5,7 +5,7 @@ export default function SiteFooter() {
     <footer className="bg-[#f5f5f7] px-5 pb-10 pt-6 text-xs leading-relaxed text-[#6e6e73]">
       <div className="mx-auto max-w-[980px]">
         <p className="border-b border-[#d2d2d7] pb-4">
-          Rubén Carrión, diseñador gráfico y community manager en Barcelona. Trabajo con negocios de Barcelona, Badalona y alrededores.
+          Rubén Carrión, diseñador gráfico y community manager en Barcelona.
         </p>
         <div className="flex flex-col gap-3 pt-4 sm:flex-row sm:items-center sm:justify-between">
           <p>Copyright © {year} Rubén Carrión. Todos los derechos reservados.</p>
