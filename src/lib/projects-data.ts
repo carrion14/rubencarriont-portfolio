@@ -35,7 +35,7 @@ export const projects: Project[] = [
       "/img/projects/2026-finques-albert/se-queda-pequeno.jpg",
     ],
     longDescription: "Gestión del Instagram de Finques Albert desde Konbi Studio, mi estudio de diseño y marketing. Planteé el plan de contenido del mes, grabé en la agencia y en viviendas, edité los reels, diseñé los carruseles y las stories y preparé el calendario y los textos de cada publicación. Cada pieza lleva un gancho al inicio y una llamada a la acción clara, porque el objetivo es que propietarios que piensan vender den el paso de escribir. La selección reúne cuatro reels y una muestra de carruseles. Publicación desde diciembre de 2026.",
-    tools: ["Premiere Pro", "Photoshop", "Planificación de contenidos", "Copywriting"],
+    tools: ["Edición de vídeo", "Diseño de carruseles", "Planificación de contenidos", "Copywriting"],
   },
   {
     id: "law-of-ash",
