@@ -14,14 +14,14 @@ export default function NotFound() {
         Esta página no existe. <span className="hero-name">O ya no.</span>
       </h1>
       <p className="mt-6 max-w-md text-base leading-relaxed text-[#6e6e73]">
-        Puede que el enlace sea antiguo. Lo que buscabas seguramente está en la página principal o en el portfolio.
+        Puede que el enlace sea antiguo. Lo que buscabas seguramente está en el portfolio.
       </p>
       <div className="mt-8 flex flex-wrap gap-3">
         <Link href="/" className="press rounded-full bg-[#0071e3] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#0077ed]">
           Ir al inicio
         </Link>
-        <Link href="/portfolio" className="press rounded-full bg-[rgba(0,0,0,0.05)] px-6 py-3 text-sm font-semibold text-[#1d1d1f] transition-colors hover:bg-[rgba(0,0,0,0.08)]">
-          Ver portfolio
+        <Link href="/" className="press rounded-full bg-[rgba(0,0,0,0.05)] px-6 py-3 text-sm font-semibold text-[#1d1d1f] transition-colors hover:bg-[rgba(0,0,0,0.08)]">
+          Volver al portfolio
         </Link>
       </div>
     </main>

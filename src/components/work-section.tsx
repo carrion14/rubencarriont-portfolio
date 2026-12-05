@@ -5,6 +5,20 @@ import { useScrollReveal } from "@/hooks/use-scroll-reveal"
 
 const jobs = [
   {
+    role: "Diseño y marketing para redes sociales",
+    company: "Finques Albert · Konbi Studio",
+    period: "Diciembre de 2026 — Actualidad",
+    responsibilities: [
+      "Gestión de la cuenta de Instagram de una agencia inmobiliaria: plan de contenido, calendario y publicación.",
+      "Grabación y edición de reels a cámara y de viviendas, además de carruseles y stories.",
+      "Contenido pensado para captar propietarios que quieren vender, con una llamada a la acción clara en cada pieza.",
+    ],
+    results: [
+      "Plan mensual de contenido aprobado y en publicación desde diciembre de 2026.",
+    ],
+    tags: ["Instagram", "Reels", "Plan de contenido", "Edición de vídeo", "Inmobiliaria"],
+  },
+  {
     role: "Diseñador Gráfico & IA Designer",
     company: "Kärcher España",
     period: "Enero de 2026 — Septiembre de 2026",

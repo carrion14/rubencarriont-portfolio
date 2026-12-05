@@ -3,9 +3,9 @@ import "./globals.css"
 
 import { serializeJsonLd, siteJsonLd, siteName, siteUrl } from "@/lib/seo"
 
-const title = "Diseñador gráfico en Barcelona · Redes y web | Rubén Carrión"
+const title = "Portfolio de diseño gráfico, campañas y web | Rubén Carrión"
 const description =
-  "Diseño gráfico, gestión de redes, web y SEO local para negocios pequeños de Barcelona y Badalona. Experiencia con Kärcher España, Bluesun y CPP."
+  "Proyectos de Rubén Carrión para Kärcher España, Bluesun, Berbel Tattoo, Finques Albert y otros: campañas, retail, packaging, editorial, redes sociales y web."
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -27,7 +27,9 @@ export const metadata: Metadata = {
     url: "/",
     siteName,
     locale: "es_ES",
-    type: "website",
+    type: "profile",
+    firstName: "Rubén",
+    lastName: "Carrión",
   },
   twitter: {
     card: "summary_large_image",

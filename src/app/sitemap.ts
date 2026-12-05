@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next"
 import { projects } from "@/lib/projects-data"
 import { portraitUrl, siteUrl } from "@/lib/seo"
 
-const lastModified = new Date("2026-10-22")
+const lastModified = new Date("2026-12-05")
 
 // Imágenes de los proyectos para Google Imágenes (solo fotos locales, sin vídeos ni embeds).
 const projectImages = projects
@@ -18,14 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: "monthly",
       priority: 1,
-      images: [portraitUrl],
-    },
-    {
-      url: `${siteUrl}/portfolio`,
-      lastModified,
-      changeFrequency: "monthly",
-      priority: 0.9,
-      images: projectImages,
+      images: [portraitUrl, ...projectImages],
     },
   ]
 }

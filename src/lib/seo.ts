@@ -99,8 +99,8 @@ export const portfolioJsonLd = {
   "@graph": [
     {
       "@type": "ProfilePage",
-      "@id": `${siteUrl}/portfolio#webpage`,
-      url: `${siteUrl}/portfolio`,
+      "@id": `${siteUrl}/#webpage`,
+      url: siteUrl,
       name: "Portfolio de Rubén Carrión",
       isPartOf: { "@id": websiteId },
       mainEntity: { "@id": personId },

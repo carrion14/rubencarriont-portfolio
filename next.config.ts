@@ -37,6 +37,12 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  async redirects() {
+    return [
+      { source: "/portfolio", destination: "/", permanent: true },
+      { source: "/portfolio/:path*", destination: "/:path*", permanent: true },
+    ]
+  },
   async headers() {
     return [
       {
