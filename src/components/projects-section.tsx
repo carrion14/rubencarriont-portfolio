@@ -46,7 +46,7 @@ function projectMatchesFilter(project: Project, filter: FilterKey): boolean {
 
 function getProjectServiceKey(project: Project): Exclude<FilterKey, "all"> {
   if (project.category === "ia") return "ia"
-  if (["karcher-instagram-ai-design", "karcher-amazon-banners", "cruz-cafune-concert"].includes(project.id)) return "content"
+  if (["finques-albert-instagram", "karcher-instagram-ai-design", "karcher-amazon-banners", "cruz-cafune-concert"].includes(project.id)) return "content"
   if (["berbel-tattoo-web", "karcher-web-campaigns"].includes(project.id) || project.category === "web") return "web"
   return "design"
 }
@@ -419,7 +419,7 @@ export default function ProjectsSection({ onNavigate }: { onNavigate: (section: 
           <p className="kicker">Portfolio</p>
           <h2 className="headline mt-3"><RevealWords text="Proyectos" /></h2>
           <p className="lead mx-auto mt-6 max-w-[640px]">
-            Trabajo real para Kärcher España, Berbel Tattoo y otros clientes, más algún proyecto propio como Law of Ash, un juego de cartas. En la pestaña IA están los trabajos donde la usé.
+            Trabajo real para Kärcher España, Finques Albert, Berbel Tattoo y otros clientes, más algún proyecto propio como Law of Ash, un juego de cartas. En la pestaña IA están los trabajos donde la usé.
           </p>
         </div>
 
