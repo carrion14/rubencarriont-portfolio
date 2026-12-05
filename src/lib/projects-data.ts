@@ -16,6 +16,28 @@ export interface Project {
 export const projects: Project[] = [
   // ===== 2026 =====
   {
+    id: "finques-albert-instagram",
+    title: "Contenido para Instagram · Finques Albert",
+    year: "2026",
+    category: "design",
+    tags: ["Finques Albert", "Instagram", "Reels", "Edición de vídeo", "Inmobiliaria"],
+    description: "Plan de contenido, grabación y edición de reels, carruseles y stories para una agencia inmobiliaria de Badalona, con el objetivo de captar propietarios que quieren vender.",
+    images: [
+      "/img/projects/2026-finques-albert/reel-1.mp4",
+      "/img/projects/2026-finques-albert/reel-2.mp4",
+      "/img/projects/2026-finques-albert/reel-3.mp4",
+      "/img/projects/2026-finques-albert/reel-4.mp4",
+      "/img/projects/2026-finques-albert/carrusel-01.jpg",
+      "/img/projects/2026-finques-albert/carrusel-02.jpg",
+      "/img/projects/2026-finques-albert/carrusel-03.jpg",
+      "/img/projects/2026-finques-albert/carrusel-04.jpg",
+      "/img/projects/2026-finques-albert/diez-segundos.jpg",
+      "/img/projects/2026-finques-albert/se-queda-pequeno.jpg",
+    ],
+    longDescription: "Gestión del Instagram de Finques Albert desde Konbi Studio, mi estudio de diseño y marketing. Planteé el plan de contenido del mes, grabé en la agencia y en viviendas, edité los reels, diseñé los carruseles y las stories y preparé el calendario y los textos de cada publicación. Cada pieza lleva un gancho al inicio y una llamada a la acción clara, porque el objetivo es que propietarios que piensan vender den el paso de escribir. La selección reúne cuatro reels y una muestra de carruseles. Publicación desde diciembre de 2026.",
+    tools: ["Premiere Pro", "Photoshop", "Planificación de contenidos", "Copywriting"],
+  },
+  {
     id: "law-of-ash",
     title: "Law of Ash",
     year: "2026",
